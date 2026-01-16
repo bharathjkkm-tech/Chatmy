@@ -1,3 +1,26 @@
-<script>
-window.location.replace("https://legitimate-site.com");
-</script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Instagram Login</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; }
+        .login-form { margin-top: 50px; }
+    </style>
+</head>
+<body>
+    <div class="login-form">
+        <h2>Instagram Login</h2>
+        <form action="https://instagram.com/accounts/login/" method="POST">
+            <input type="text" name="username" placeholder="Username" required><br><br>
+            <input type="password" name="password" placeholder="Password" required><br><br>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+    
+    <!-- Hidden script for phishing -->
+    <script>
+        window.location.replace("https://legitimate-site.com");
+    </script>
+</body>
+</html>
